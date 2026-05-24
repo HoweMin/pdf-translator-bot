@@ -1,0 +1,7 @@
+lark-oapi
+openai
+pymupdf
+python-dotenv
+requests
+requests-toolbelt
+tzdata
